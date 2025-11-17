@@ -35,7 +35,6 @@
     <property name="java.class.version" value="65.0"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="skipTests" value="false"/>
     <property name="os.version" value="10.0"/>
     <property name="library.jansi.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\lib\jansi-native"/>
     <property name="user.home" value="C:\Users\Steam Deck"/>
@@ -44,9 +43,10 @@
     <property name="java.specification.version" value="21"/>
     <property name="user.name" value="Steam Deck"/>
     <property name="java.class.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\boot\plexus-classworlds-2.9.0.jar"/>
+    <property name="org.slf4j.simpleLogger.defaultLogLevel" value="error"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test -DskipTests=false"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -q"/>
     <property name="java.home" value="C:\Program Files\Amazon Corretto\jdk21.0.8_9"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -64,35 +64,35 @@
     <property name="sun.cpu.isalist" value="amd64"/>
   </properties>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToHexDigit" time="0.001"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToBinary" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToBinary" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testShortArrayToInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToHexDigit_2args" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryBeMsb0ToHexDigit_2args" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryBeMsb0ToHexDigit_2args" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteToHex" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryBeMsb0ToHexDigit" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryBeMsb0ToHexDigit" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToShort" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testShortToBinary" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToHexDigitMsb0_bits" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToHexDigitMsb0_bits" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexToByte" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexToLong" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testShortArrayToLong" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteArrayToLong" time="0.001"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteArrayToUuid" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteArrayToLong" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteArrayToUuid" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToShortArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexDigitMsb0ToBinary" time="0.001"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testUuidToByteArray" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexDigitMsb0ToBinary" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testUuidToByteArray" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToShortArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntArrayToLong" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexDigitMsb0ToInt" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testShortToByteArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testShortToByteArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexDigitToBinary" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexToInt" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToByteArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToByteArray" time="0.002"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToHexDigitMsb0" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToByteArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToBinary" time="0"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToByteArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToBinary" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexDigitToInt" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToHex" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToHex" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testShortToHex" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testLongToIntArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteToBinary" time="0"/>
@@ -103,6 +103,6 @@
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testHexToShort" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testIntToHexDigit" time="0"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToHexDigitMsb0_4bits_2args" time="0"/>
-  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteArrayToShort" time="0.002"/>
+  <testcase classname="org.apache.commons.lang3.ConversionTest" name="testByteArrayToShort" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.ConversionTest" name="testBinaryToInt" time="0"/>
 </testsuite>

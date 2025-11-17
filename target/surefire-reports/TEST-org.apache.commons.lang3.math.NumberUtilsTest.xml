@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuite tests="82" failures="0" name="org.apache.commons.lang3.math.NumberUtilsTest" time="0.015" errors="1" skipped="0">
+<testsuite tests="82" failures="0" name="org.apache.commons.lang3.math.NumberUtilsTest" time="0.012" errors="1" skipped="0">
   <properties>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="java.vm.version" value="21.0.8+9-LTS"/>
@@ -35,7 +35,6 @@
     <property name="java.class.version" value="65.0"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="skipTests" value="false"/>
     <property name="os.version" value="10.0"/>
     <property name="library.jansi.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\lib\jansi-native"/>
     <property name="user.home" value="C:\Users\Steam Deck"/>
@@ -44,9 +43,10 @@
     <property name="java.specification.version" value="21"/>
     <property name="user.name" value="Steam Deck"/>
     <property name="java.class.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\boot\plexus-classworlds-2.9.0.jar"/>
+    <property name="org.slf4j.simpleLogger.defaultLogLevel" value="error"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test -DskipTests=false"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -q"/>
     <property name="java.home" value="C:\Program Files\Amazon Corretto\jdk21.0.8_9"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -69,8 +69,8 @@
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinimumFloat" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinimumShort" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinLong_nullArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateNumber" time="0.002"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToLongString" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateNumber" time="0.003"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToLongString" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxByte_emptyArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToIntStringI" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxShort_nullArray" time="0"/>
@@ -84,26 +84,26 @@
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxDouble_emptyArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxInt_emptyArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxLong_emptyArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToByteStringI" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToByteStringI" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToFloatString" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinFloat_emptyArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinFloat_emptyArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinFloat" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxFloat_emptyArray" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxFloat_emptyArray" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinShort" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateNumberMagnitude" time="0.002"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinFloat_nullArray" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateNumberMagnitude" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinFloat_nullArray" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToByteString" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testLang300" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testLang381" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxDouble" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinimumDouble" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxLong_nullArray" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxLong_nullArray" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testIsDigits" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinByte_nullArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinByte_nullArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateBigDecimal" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testConstants" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCompareDouble" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinimumByte" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinimumByte" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinimumLong" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testIsNumber" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinDouble" time="0"/>
@@ -121,9 +121,9 @@
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateNumberFailure_4" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaximumByte" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaximumLong" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxFloat" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxFloat" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxShort" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCompareFloat" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCompareFloat" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="TestLang747" time="0">
     <error message="For input string: &quot;80000000&quot; under radix 16" type="java.lang.NumberFormatException">java.lang.NumberFormatException: For input string: &quot;80000000&quot; under radix 16
 	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
@@ -138,18 +138,18 @@
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinByte_emptyArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinInt" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinInt_nullArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinInt_nullArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMinShort_nullArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxInt_nullArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testStringToDoubleString" time="0"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testStringToDoubleString" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaximumFloat" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaximumShort" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToShortStringI" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToShortStringI" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateInteger" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToLongStringL" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testStringToDoubleStringD" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testToShortString" time="0"/>
-  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testConstructor" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testConstructor" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testStringCreateNumberEnsureNoPrecisionLoss" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testMaxByte_nullArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.math.NumberUtilsTest" name="testCreateDouble" time="0"/>

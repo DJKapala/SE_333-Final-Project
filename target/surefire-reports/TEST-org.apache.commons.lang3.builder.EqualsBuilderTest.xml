@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuite tests="47" failures="0" name="org.apache.commons.lang3.builder.EqualsBuilderTest" time="0.013" errors="0" skipped="0">
+<testsuite tests="47" failures="0" name="org.apache.commons.lang3.builder.EqualsBuilderTest" time="0.02" errors="0" skipped="0">
   <properties>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="java.vm.version" value="21.0.8+9-LTS"/>
@@ -35,7 +35,6 @@
     <property name="java.class.version" value="65.0"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="skipTests" value="false"/>
     <property name="os.version" value="10.0"/>
     <property name="library.jansi.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\lib\jansi-native"/>
     <property name="user.home" value="C:\Users\Steam Deck"/>
@@ -44,9 +43,10 @@
     <property name="java.specification.version" value="21"/>
     <property name="user.name" value="Steam Deck"/>
     <property name="java.class.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\boot\plexus-classworlds-2.9.0.jar"/>
+    <property name="org.slf4j.simpleLogger.defaultLogLevel" value="error"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test -DskipTests=false"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -q"/>
     <property name="java.home" value="C:\Program Files\Amazon Corretto\jdk21.0.8_9"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -65,11 +65,11 @@
   </properties>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testCharArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testObjectArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testObjectBuild" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testObjectBuild" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testFloatArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiCharArray" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiCharArray" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testByteArrayHiddenByObject" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testReflectionEquals" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testReflectionEquals" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testAccessors" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testByteArray" time="0"/>
@@ -78,18 +78,18 @@
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testReset" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testShort" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testSuper" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testByte" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testByte" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testChar" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testLong" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testCyclicalObjectReferences" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testCyclicalObjectReferences" time="0.003"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testObjectArrayHiddenByObject" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testShortArrayHiddenByObject" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiByteArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiBooleanArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testLongArrayHiddenByObject" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testLongArrayHiddenByObject" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testCharArrayHiddenByObject" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testReflectionEqualsExcludeFields" time="0.001"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiFloatArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testReflectionEqualsExcludeFields" time="0.002"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiFloatArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMixedArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testBoolean" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiIntArray" time="0"/>
@@ -102,12 +102,12 @@
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testNpeForNullElement" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiLongArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testFloatArrayHiddenByObject" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testIntArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testIntArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testDouble" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testReflectionHierarchyEquals" time="0.006"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testDoubleArrayHiddenByObject" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testObject" time="0.001"/>
-  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiDoubleArray" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testObject" time="0"/>
+  <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiDoubleArray" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testMultiShortArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.EqualsBuilderTest" name="testDoubleArray" time="0"/>
 </testsuite>

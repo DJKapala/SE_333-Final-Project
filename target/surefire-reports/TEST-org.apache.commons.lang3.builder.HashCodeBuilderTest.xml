@@ -35,7 +35,6 @@
     <property name="java.class.version" value="65.0"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="skipTests" value="false"/>
     <property name="os.version" value="10.0"/>
     <property name="library.jansi.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\lib\jansi-native"/>
     <property name="user.home" value="C:\Users\Steam Deck"/>
@@ -44,9 +43,10 @@
     <property name="java.specification.version" value="21"/>
     <property name="user.name" value="Steam Deck"/>
     <property name="java.class.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\boot\plexus-classworlds-2.9.0.jar"/>
+    <property name="org.slf4j.simpleLogger.defaultLogLevel" value="error"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test -DskipTests=false"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -q"/>
     <property name="java.home" value="C:\Program Files\Amazon Corretto\jdk21.0.8_9"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -78,17 +78,17 @@
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testLong" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testFloatArrayAsObject" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testIntArrayAsObject" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHashCodeEx1" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHashCodeEx2" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHashCodeEx1" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHashCodeEx2" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHashCodeEx3" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testBoolean" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testBoolean" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testBooleanArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testDoubleArrayAsObject" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHierarchyHashCodeEx1" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHierarchyHashCodeEx2" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testConstructorEx1" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testConstructorEx2" time="0"/>
-  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionObjectCycle" time="0.002"/>
+  <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionObjectCycle" time="0.003"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testReflectionHierarchyHashCode" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testObjectArrayAsObject" time="0"/>
   <testcase classname="org.apache.commons.lang3.builder.HashCodeBuilderTest" name="testBooleanMultiArray" time="0"/>

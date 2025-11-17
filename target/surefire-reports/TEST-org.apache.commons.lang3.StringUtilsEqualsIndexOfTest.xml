@@ -35,7 +35,6 @@
     <property name="java.class.version" value="65.0"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="skipTests" value="false"/>
     <property name="os.version" value="10.0"/>
     <property name="library.jansi.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\lib\jansi-native"/>
     <property name="user.home" value="C:\Users\Steam Deck"/>
@@ -44,9 +43,10 @@
     <property name="java.specification.version" value="21"/>
     <property name="user.name" value="Steam Deck"/>
     <property name="java.class.path" value="C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.11\boot\plexus-classworlds-2.9.0.jar"/>
+    <property name="org.slf4j.simpleLogger.defaultLogLevel" value="error"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean test -DskipTests=false"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher test -q"/>
     <property name="java.home" value="C:\Program Files\Amazon Corretto\jdk21.0.8_9"/>
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -71,10 +71,10 @@
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsOnly_String" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOf_String" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsAny_StringCharArrayWithBadSupplementaryChars" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testOrdinalIndexOf" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringStringWithSupplementaryChars" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testOrdinalIndexOf" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringStringWithSupplementaryChars" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContains_String" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testEqualsIgnoreCase" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testEqualsIgnoreCase" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsNone_CharArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfIgnoreCase_StringInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsAny_StringWithBadSupplementaryChars" time="0"/>
@@ -83,33 +83,33 @@
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAny_StringString" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfIgnoreCase_String" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsIgnoreCase_StringString" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringString" time="0"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringString" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContains_Char" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOf_char" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAny_StringCharArrayWithSupplementaryChars" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOf_charInt" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOf_charInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsNone_String" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsIgnoreCase_LocaleIndependence" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsAny_StringString" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringCharArrayWithSupplementaryChars" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringCharArrayWithSupplementaryChars" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOf_charInt" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsNone_StringWithBadSupplementaryChars" time="0"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsNone_StringWithBadSupplementaryChars" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAnyBut_StringCharArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsAny_StringWithSupplementaryChars" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOf_StringInt" time="0.002"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOf_StringInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOf_StringInt" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAny_StringStringArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testEquals" time="0.002"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testEquals" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOf_char" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsOnly_CharArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsWhitespace" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAny_StringStringWithSupplementaryChars" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOfAny_StringStringArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsAny_StringCharArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOfAny_StringStringArray" time="0.001"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsAny_StringCharArray" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testLastIndexOfIgnoreCase_String" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testCustomCharSequence" time="0.001"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOf_String" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContainsNone_CharArrayWithBadSupplementaryChars" time="0"/>
   <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testIndexOfAny_StringCharArray" time="0"/>
-  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContains_StringWithBadSupplementaryChars" time="0"/>
+  <testcase classname="org.apache.commons.lang3.StringUtilsEqualsIndexOfTest" name="testContains_StringWithBadSupplementaryChars" time="0.004"/>
 </testsuite>
